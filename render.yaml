@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: ndx-card-shop
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: cd backend && npm install --omit=dev
+    startCommand: cd backend && node server.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: SHOPIER_PAT
+        sync: false
+      - key: SHOPIER_WEBHOOK_TOKEN
+        sync: false
+      - key: NODE_ENV
+        value: production

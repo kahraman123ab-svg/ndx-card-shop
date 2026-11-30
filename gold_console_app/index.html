@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nostalgia Duelists DX — Card Shop</title>
+  <link rel="stylesheet" href="css/console_switch_aaa.css">
+</head>
+<body>
+
+<div id="triple-a-stage">
+  <div class="scanline-overlay"></div>
+
+  <header class="switch-header">
+    <div class="brand-wrapper">
+      <span class="console-pill">SWITCH OS v8.0</span>
+      <h1 class="game-title">Nostalgia Duelists DX</h1>
+    </div>
+    <div class="player-stats">
+      <div class="stat-chip">
+        <span class="dim">CODEX:</span><span class="cyan">130,000 CARDS</span>
+      </div>
+      <div class="stat-chip gold-chip">
+        <span class="dim">ORDERS:</span><span class="green" id="order-chip-text">…</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="console-viewport">
+
+    <div class="shop-hero-header">
+      <h2><span>◈</span><span>Card Shop — Decks &amp; Packs</span></h2>
+      <span class="hero-store">UMUTISTAN / UMUTTO7 · SHOPIER SECURED</span>
+    </div>
+
+    <!-- OYUN KODU BANDI -->
+    <div class="gamecode-bar">
+      <div class="gc-left">
+        <div class="gc-label">SENİN OYUN KODUN</div>
+        <div class="gc-hint">Satın alırken Shopier'in “Sipariş Notu” alanına bu kod otomatik yapıştırılır.</div>
+      </div>
+      <div class="gc-code" id="game-code" title="Kopyalamak için dokun">NDX-••••-••••</div>
+      <button class="gc-copy" id="gc-copy">KOPYALA</button>
+    </div>
+
+    <div class="official-decks-grid">
+
+      <div class="deck-banner-card">
+        <div class="banner-img-frame">
+          <img src="assets/triple_punisher_garga.png" alt="Triple Punisher">
+          <span class="badge-tag">3 DECKS</span>
+        </div>
+        <div class="deck-card-body">
+          <div class="deck-title">TRIPLE PUNISHER (IMPACT)</div>
+          <div class="deck-sub-desc">3 Garga Decks · 52 Cards · Deity Dragon Tribe</div>
+          <button class="deck-buy-btn" data-key="garga">BUY · 175 TL</button>
+        </div>
+      </div>
+
+      <div class="deck-banner-card">
+        <div class="banner-img-frame">
+          <img src="assets/lost_dimension_ace.png" alt="Lost Dimension">
+          <span class="badge-tag purple">LOST WORLD</span>
+        </div>
+        <div class="deck-card-body">
+          <div class="deck-title">LOST DIMENSION (VILE DEMISE)</div>
+          <div class="deck-sub-desc">Special Flag · 30 Cards · Vanity End Destroyer</div>
+          <button class="deck-buy-btn" data-key="lost">BUY · 350 TL</button>
+        </div>
+      </div>
+
+      <div class="deck-banner-card featured-god">
+        <div class="banner-img-frame">
+          <img src="assets/buddyfight_10th_anniversary.png" alt="10th Anniversary">
+          <span class="badge-tag">MEMORIAL</span>
+        </div>
+        <div class="deck-card-body">
+          <div class="deck-title gold-title">10TH ANNIVERSARY SET</div>
+          <div class="deck-sub-desc">60 Cards + 10 Ultra Rare · Deluxe Sleeve</div>
+          <button class="deck-buy-btn gold-btn" data-key="anniversary">BUY · 700 TL</button>
+        </div>
+      </div>
+
+      <div class="deck-banner-card">
+        <div class="banner-img-frame">
+          <img src="assets/buddy_again_vol3.png" alt="Buddy Again Vol.3" class="contain">
+          <span class="badge-tag cyan-border">BOOSTER</span>
+        </div>
+        <div class="deck-card-body">
+          <div class="deck-title">BUDDY AGAIN VOL.3</div>
+          <div class="deck-sub-desc">Beyond the Ages Booster · Sleeve Skin</div>
+          <button class="deck-buy-btn" data-key="buddy_again">BUY · 50 TL</button>
+        </div>
+      </div>
+
+    </div>
+
+    <section class="verify-panel">
+      <div class="verify-left">
+        <div class="verify-title">OTOMATİK EŞLEŞME DURUMU</div>
+        <div class="verify-desc">
+          Ödeme onaylandığı an Shopier <b>webhook</b> gönderir; kod eşleşirse kartlar
+          <b>kendiliğinden</b> açılır. Aşağıdaki manuel alan yalnızca yedek yoldur.
+        </div>
+        <div id="sync-state" class="sync-state"><span class="dot"></span> Dinleniyor…</div>
+      </div>
+      <div class="verify-right">
+        <input id="order-input" type="text" inputmode="numeric" placeholder="Sipariş No (yedek)" autocomplete="off">
+        <button id="order-verify-btn">EŞLEŞTİR</button>
+      </div>
+      <div id="verify-result" class="verify-result"></div>
+    </section>
+
+    <div class="shop-footer">
+      <span>Ödeme 100% Shopier + banka 3D Secure. Kart/SMS bilgisi bu uygulamaya girilmez.</span>
+      <span id="api-state" class="api-state">API: —</span>
+    </div>
+
+  </main>
+</div>
+
+<div id="reveal-overlay"><div id="reveal-card"></div></div>
+
+<script src="../engine_gold_modules/ui_term_masker.js"></script>
+<script src="../engine_gold_modules/gacha_flip_modal.js"></script>
+<script src="js/shopier_client.js"></script>
+<script src="js/triple_a_engine.js"></script>
+</body>
+</html>
