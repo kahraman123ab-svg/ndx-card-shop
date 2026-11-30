@@ -23,11 +23,11 @@ const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
 
 /* ---------------- ÜRÜN HARİTASI ---------------- */
 const PRODUCTS = {
-  '53649147': { key: 'garga',       name: 'Triple Punisher - 3 Garga Decks',       price: 175, cards: 52 },
-  '53649148': { key: 'lost',        name: 'Lost Dimension - Vile Demise Ace Deck', price: 350, cards: 30 },
-  '53649149': { key: 'anniversary', name: '10th Anniversary Memorial Card Set',     price: 700, cards: 60 },
-  '53649150': { key: 'buddy_again', name: 'Buddy Again Vol.3 - Beyond the Ages',    price: 50,  cards: 10 },
-  '53650202': { key: 'test_1tl',    name: 'TEST - 1 TL (Buddy Again kartlari)',      price: 1,   cards: 10 }
+  '53650751': { key: 'garga', name: 'NDX Impact Destesi - 52 Kart', price: 175, cards: 52 },
+  '53650752': { key: 'lost', name: 'NDX Lost Dimension Destesi - 30 Kart', price: 350, cards: 30 },
+  '53650753': { key: 'anniversary', name: 'NDX 10. Yil Koleksiyon Seti - 60 Kart', price: 700, cards: 60 },
+  '53650754': { key: 'buddy_again', name: 'NDX Vol.3 Yukseltme Paketi - 10 Kart', price: 50, cards: 10 },
+  '53650757': { key: 'test_1tl', name: 'NDX Test Urunu - 1 TL (10 Kart)', price: 1, cards: 10 }
 };
 const byKey = (k) => Object.keys(PRODUCTS).find(id => PRODUCTS[id].key === k);
 

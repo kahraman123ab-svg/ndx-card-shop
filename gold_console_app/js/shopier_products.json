@@ -1,16 +1,16 @@
 [
   {
-    "id": "53650202",
-    "title": "TEST - 1 TL (Buddy Again kartları)",
-    "description": "Ödeme testi için 1 TL'lik sürüm. Gerçek Buddy Again kartları teslim edilir.",
+    "id": "53650757",
+    "title": "NDX Test Urunu - 1 TL (10 Kart)",
+    "description": "Odeme testi icin 1 TL'lik urun. Gercek 10 kartlik Vol.3 icerigi teslim edilir.",
     "type": "digital",
-    "url": "https://www.shopier.com/53650202",
+    "url": "https://www.shopier.com/53650757",
     "media": [
       {
         "id": "1",
         "type": "image",
         "placement": 1,
-        "url": "https://cdn.shopier.app/pictures_large/umutto7_f669fac4-5bf8-46bc-abce-b73e8b6eb6a6.png"
+        "url": "https://ndx-card-shop.onrender.com/assets/buddy_again_vol3.png"
       }
     ],
     "priceData": {
@@ -34,19 +34,17 @@
     "dispatchDuration": 0
   },
   {
-    "id": "53649147",
-    "title": "Triple Punisher - 3 Garga Decks (Impact)",
-    "description": "Future Card Buddyfight Ace - 3 Garga Decks Impact Set. 3D Flip Kazı-Kazan Dijital Deste.",
+    "id": "53650751",
+    "title": "NDX Impact Destesi - 52 Kart",
+    "description": "3 deste degerinde 52 kartlik dijital deste.",
     "type": "digital",
-    "dateCreated": "2026-11-30T23:27:49+0300",
-    "dateUpdated": "2026-11-30T23:27:49+0300",
-    "url": "https://www.shopier.com/53649147",
+    "url": "https://www.shopier.com/53650751",
     "media": [
       {
         "id": "1",
         "type": "image",
-        "url": "https://cdn.shopier.app/pictures_large/umutto7_e55411f4-4760-40b4-8153-e1673c6ba581.jpg",
-        "placement": 1
+        "placement": 1,
+        "url": "https://ndx-card-shop.onrender.com/assets/triple_punisher_garga.png"
       }
     ],
     "priceData": {
@@ -70,19 +68,17 @@
     "dispatchDuration": 0
   },
   {
-    "id": "53649148",
-    "title": "Lost Dimension - Vile Demise Ace Deck",
-    "description": "Future Card Buddyfight Ace - Lost Dimension Special Flag & Deck Set. 3D Flip Kazı-Kazan Dijital Deste.",
+    "id": "53650752",
+    "title": "NDX Lost Dimension Destesi - 30 Kart",
+    "description": "30 kartlik temali dijital deste.",
     "type": "digital",
-    "dateCreated": "2026-11-30T23:27:49+0300",
-    "dateUpdated": "2026-11-30T23:27:49+0300",
-    "url": "https://www.shopier.com/53649148",
+    "url": "https://www.shopier.com/53650752",
     "media": [
       {
         "id": "1",
         "type": "image",
-        "url": "https://cdn.shopier.app/pictures_large/umutto7_95ac5602-31b1-4b24-9712-3367fcd5ccf9.jpg",
-        "placement": 1
+        "placement": 1,
+        "url": "https://ndx-card-shop.onrender.com/assets/lost_dimension_ace.png"
       }
     ],
     "priceData": {
@@ -106,19 +102,17 @@
     "dispatchDuration": 0
   },
   {
-    "id": "53649149",
-    "title": "10th Anniversary Memorial Card Set",
-    "description": "Future Card Buddyfight 10th Anniversary Memorial Card & Sleeve Deluxe Set. Efsanevi Koleksiyon Paketi.",
+    "id": "53650753",
+    "title": "NDX 10. Yil Koleksiyon Seti - 60 Kart",
+    "description": "60 kartlik koleksiyon seti.",
     "type": "digital",
-    "dateCreated": "2026-11-30T23:27:50+0300",
-    "dateUpdated": "2026-11-30T23:27:50+0300",
-    "url": "https://www.shopier.com/53649149",
+    "url": "https://www.shopier.com/53650753",
     "media": [
       {
         "id": "1",
         "type": "image",
-        "url": "https://cdn.shopier.app/pictures_large/umutto7_46855245-5383-4168-b28c-4bf3e119f758.jpg",
-        "placement": 1
+        "placement": 1,
+        "url": "https://ndx-card-shop.onrender.com/assets/buddyfight_10th_anniversary.png"
       }
     ],
     "priceData": {
@@ -142,19 +136,17 @@
     "dispatchDuration": 0
   },
   {
-    "id": "53649150",
-    "title": "Buddy Again Vol.3 - Beyond the Ages Booster",
-    "description": "Buddy Again Vol.3 Beyond the Ages Premium Booster Pack & Custom Sleeve Skin.",
+    "id": "53650754",
+    "title": "NDX Vol.3 Yukseltme Paketi - 10 Kart",
+    "description": "10 kartlik yukseltme paketi.",
     "type": "digital",
-    "dateCreated": "2026-11-30T23:27:51+0300",
-    "dateUpdated": "2026-11-30T23:27:51+0300",
-    "url": "https://www.shopier.com/53649150",
+    "url": "https://www.shopier.com/53650754",
     "media": [
       {
         "id": "1",
         "type": "image",
-        "url": "https://cdn.shopier.app/pictures_large/umutto7_49fc6313-0213-4a62-be99-bb569663e8b5.jpg",
-        "placement": 1
+        "placement": 1,
+        "url": "https://ndx-card-shop.onrender.com/assets/buddy_again_vol3.png"
       }
     ],
     "priceData": {

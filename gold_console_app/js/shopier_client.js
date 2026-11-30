@@ -5,10 +5,10 @@
 const ShopierClient = (function () {
 
   const PRODUCTS = {
-    garga:       { id: "53649147", name: "Triple Punisher - 3 Garga Decks",       price: 175, cards: 52, asset: "assets/triple_punisher_garga.png" },
-    lost:        { id: "53649148", name: "Lost Dimension - Vile Demise Ace Deck", price: 350, cards: 30, asset: "assets/lost_dimension_ace.png" },
-    anniversary: { id: "53649149", name: "10th Anniversary Memorial Card Set",     price: 700, cards: 60, asset: "assets/buddyfight_10th_anniversary.png" },
-    buddy_again: { id: "53649150", name: "Buddy Again Vol.3 - Beyond the Ages",    price: 50,  cards: 10, asset: "assets/buddy_again_vol3.png" }
+    garga: { id: "53650751", name: "NDX Impact Destesi - 52 Kart", price: 175, cards: 52, asset: "assets/triple_punisher_garga.png" },
+    lost: { id: "53650752", name: "NDX Lost Dimension Destesi - 30 Kart", price: 350, cards: 30, asset: "assets/lost_dimension_ace.png" },
+    anniversary: { id: "53650753", name: "NDX 10. Yil Koleksiyon Seti - 60 Kart", price: 700, cards: 60, asset: "assets/buddyfight_10th_anniversary.png" },
+    buddy_again: { id: "53650754", name: "NDX Vol.3 Yukseltme Paketi - 10 Kart", price: 50, cards: 10, asset: "assets/buddy_again_vol3.png" }
   };
 
   const API_BASE = "";               // aynı origin
