@@ -1,8 +1,42 @@
 [
   {
+    "id": "53650202",
+    "title": "TEST - 1 TL (Buddy Again kartları)",
+    "description": "Ödeme testi için 1 TL'lik sürüm. Gerçek Buddy Again kartları teslim edilir.",
+    "type": "digital",
+    "url": "https://www.shopier.com/53650202",
+    "media": [
+      {
+        "id": "1",
+        "type": "image",
+        "placement": 1,
+        "url": "https://cdn.shopier.app/pictures_large/umutto7_f669fac4-5bf8-46bc-abce-b73e8b6eb6a6.png"
+      }
+    ],
+    "priceData": {
+      "currency": "TRY",
+      "price": "1.00",
+      "discount": false,
+      "discountedPrice": "1.00",
+      "shippingPrice": "0.00",
+      "vatPercent": ""
+    },
+    "stockStatus": "inStock",
+    "stockQuantity": 9999,
+    "shippingPayer": "sellerPays",
+    "categories": [],
+    "variants": [],
+    "options": [],
+    "singleOption": false,
+    "customListing": false,
+    "customNote": "",
+    "placementScore": "",
+    "dispatchDuration": 0
+  },
+  {
     "id": "53649147",
     "title": "Triple Punisher - 3 Garga Decks (Impact)",
-    "description": "Future Card Buddyfight Ace - 3 Garga Decks Impact Set. 3D Flip Kaz\u0131-Kazan Dijital Deste.",
+    "description": "Future Card Buddyfight Ace - 3 Garga Decks Impact Set. 3D Flip Kazı-Kazan Dijital Deste.",
     "type": "digital",
     "dateCreated": "2026-11-30T23:27:49+0300",
     "dateUpdated": "2026-11-30T23:27:49+0300",
@@ -38,7 +72,7 @@
   {
     "id": "53649148",
     "title": "Lost Dimension - Vile Demise Ace Deck",
-    "description": "Future Card Buddyfight Ace - Lost Dimension Special Flag & Deck Set. 3D Flip Kaz\u0131-Kazan Dijital Deste.",
+    "description": "Future Card Buddyfight Ace - Lost Dimension Special Flag & Deck Set. 3D Flip Kazı-Kazan Dijital Deste.",
     "type": "digital",
     "dateCreated": "2026-11-30T23:27:49+0300",
     "dateUpdated": "2026-11-30T23:27:49+0300",

@@ -26,7 +26,8 @@ const PRODUCTS = {
   '53649147': { key: 'garga',       name: 'Triple Punisher - 3 Garga Decks',       price: 175, cards: 52 },
   '53649148': { key: 'lost',        name: 'Lost Dimension - Vile Demise Ace Deck', price: 350, cards: 30 },
   '53649149': { key: 'anniversary', name: '10th Anniversary Memorial Card Set',     price: 700, cards: 60 },
-  '53649150': { key: 'buddy_again', name: 'Buddy Again Vol.3 - Beyond the Ages',    price: 50,  cards: 10 }
+  '53649150': { key: 'buddy_again', name: 'Buddy Again Vol.3 - Beyond the Ages',    price: 50,  cards: 10 },
+  '53650202': { key: 'test_1tl',    name: 'TEST - 1 TL (Buddy Again kartlari)',      price: 1,   cards: 10 }
 };
 const byKey = (k) => Object.keys(PRODUCTS).find(id => PRODUCTS[id].key === k);
 
